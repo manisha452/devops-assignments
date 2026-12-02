@@ -1,0 +1,23 @@
+
+===== System Info: Wed Dec  2 14:42:31 UTC 2026 =====
+
+Hostname:      DESKTOP-7QGVLHF
+Date/Time:     Wed Dec  2 14:42:31 UTC 2026
+Logged-in user: manisha
+
+--- Disk Usage (/) ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  2.7G  954G   1% /
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       653Mi       4.0Gi        26Mi       1.3Gi       5.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+--- Top 5 Processes by Memory ---
+USER      PID  %CPU  %MEM  VSZ      RSS    TTY  STAT  START  TIME  COMMAND                                                                                        
+root      198  0.0   0.3   107024   22528  ?    Ssl   13:59  0:00  /usr/bin/python3                   /usr/share/unattended-upgrades/unattended-upgrade-shutdown  --wait-for-signal
+root      52   0.0   0.2   50432    16360  ?    S<s   13:59  0:00  /usr/lib/systemd/systemd-journald                                                              
+root      167  0.0   0.2   1755840  13956  ?    Ssl   13:59  0:00  /usr/libexec/wsl-pro-service       -vv                                                         
+root      1    0.0   0.2   21732    13004  ?    Ss    13:59  0:00  /sbin/init                                                                                     
+systemd+  139  0.0   0.2   21452    11964  ?    Ss    13:59  0:00  /usr/lib/systemd/systemd-resolved                                                              
